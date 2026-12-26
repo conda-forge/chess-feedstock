@@ -1,5 +1,5 @@
 {% set name = "chess" %}
-{% set version = "2.0.0" %}
+{% set version = "2.1.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/chess-{{ version }}.tar.gz
-  sha256: 071e69c865878394d0a17523781049b2a0d86fc32eb08a35659427c03f041299
+  sha256: 6ab7bbe593fd7a7462b51d2e929f40bc166727204875b3fcd02cbb4d7cd0e8ea
 
 build:
   noarch: python
